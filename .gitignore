@@ -1,0 +1,9 @@
+# Jekyll build output and local tooling
+_site/
+.jekyll-cache/
+.sass-cache/
+.idea/
+
+# Context files, not linked on the site
+assets/files/rl_hons_project_report.pdf
+assets/files/cricket_spin_classifier_report.pdf

@@ -86,3 +86,15 @@ img.project-image {
 .project-title {
     font-weight: bold;
 }
+video.project-video {
+    width: 100%;
+    height: auto;
+    display: block;
+    background-color: #000000;
+}
+
+.video-caption {
+    font-size: 0.8rem;
+    font-style: italic;
+    margin: 0.5rem 0 1rem;
+}
