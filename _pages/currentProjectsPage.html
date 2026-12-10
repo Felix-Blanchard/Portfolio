@@ -36,8 +36,11 @@ permalink: /current-projects/
 
 <div class="project-section">
 
-    <!-- <img class="project-image" src="/Portfolio/assets/images/YOUR_IMAGE.jpg" alt="Project Image"> -->
-    <br>
+    <video class="project-video" data-speed="0.25" autoplay muted loop playsinline controls preload="metadata">
+        <source src="{{ '/assets/videos/Felix_Left_Carrom.MP4-19.mp4' | relative_url }}" type="video/mp4">
+        Your browser can't play this video.
+    </video>
+    <p class="video-caption">A left-handed carrom ball delivery, slowed to 0.25x speed.</p>
 
     <div class="project-title">
         Cricket spin bowling delivery classifier
@@ -74,3 +77,12 @@ permalink: /current-projects/
     </div>
 
 </div>
+
+<script>
+    document.querySelectorAll("video[data-speed]").forEach(function (video) {
+        var speed = parseFloat(video.dataset.speed);
+        video.defaultPlaybackRate = speed;
+        video.playbackRate = speed;
+        video.addEventListener("loadedmetadata", function () { video.playbackRate = speed; });
+    });
+</script>
